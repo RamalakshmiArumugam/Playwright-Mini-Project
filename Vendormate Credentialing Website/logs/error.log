@@ -1,0 +1,52 @@
+2025-09-16 17:35:56: VDB-Badge Photo : [ERROR]: Expected header:  Contact & Personal Information , but found: Contact & Personal Information
+2025-09-17 12:13:07: VDB-Badge Photo : [ERROR]: Expected header:  Contact & Personal Information , but found: Contact & Personal Information
+2025-09-17 16:32:55: VDB-Badge Photo : [ERROR]: Expected header:  Contact & Personal Information , but found: Contact & Personal Information
+2025-09-17 18:38:07: VDB-Badge Photo : [ERROR]: Expected header:  Contact & Personal Information , but found: Contact & Personal Information
+2025-09-17 19:22:54: VDB-Badge Photo : [ERROR]: Expected header:  Contact & Personal Information , but found: Contact & Personal Information
+2025-09-17 19:56:56: VDB-Badge Photo : [ERROR]: Validating first header on profile page : Expected header is :  Contact & Personal Information , but found: Contact & Personal Information
+2025-09-22 20:18:42: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-22 23:08:24: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-22 23:17:04: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-22 23:28:36: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 00:12:33: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 00:17:37: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 10:56:09: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 10:57:40: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:07:47: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:09:30: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:11:31: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:21:50: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:25:02: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:29:41: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:30:55: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:40:54: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 11:57:42: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 12:05:37: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 12:05:37: VDB-Badge Photo : [ERROR]: Validating DMT Search Filter page title: Expected Title is: Top Level Filter, but found: Showing the first 10000 of 94482 total results. Use the filters to further limit your results.
+2025-09-23 12:31:14: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 12:39:03: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 12:53:44: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 13:01:39: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 13:04:48: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 13:36:06: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 14:55:52: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 14:58:35: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 16:00:44: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 16:06:50: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 16:20:40: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 16:30:58: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-23 16:39:05: VDB-Badge Photo : [ERROR]: Validating DMT Submenu is visible and Expected Submenu name is: Document Management Tool, but found: DMT Dashboard
+2025-09-24 16:18:26: VDB-Badge Photo : [ERROR]: Expected Rep Email: Status,Note,UserID,Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-24 16:59:42: VDB-Badge Photo : [ERROR]: Expected Rep Email: [Status","Note","UserID","Date"] , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-24 17:01:11: VDB-Badge Photo : [ERROR]: Expected Rep Email: ["Status","Note","UserID","Date"] , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-24 17:19:30: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: ["Status"],["Note"],["UserID"],["Date"] , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-24 17:23:18: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID, Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-26 11:57:49: VDB-Badge Photo : [ERROR]: Validating DMT Search Filter page title: Expected Title is: Top Level Filter, but found: Showing the first 10000 of 94490 total results. Use the filters to further limit your results.
+2025-09-26 11:57:59: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID, Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-26 12:02:34: VDB-Badge Photo : [ERROR]: Validating DMT Search Filter page title: Expected Title is: Top Level Filter, but found: Showing the first 10000 of 94490 total results. Use the filters to further limit your results.
+2025-09-26 12:02:45: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID, Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-26 14:09:47: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID, Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-29 16:56:07: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID,Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-29 17:53:44: VDB-Badge Photo : [ERROR]: Validating DMT Search Filter page title: Expected Title is: Top Level Filter, but found: Showing the first 10000 of 94490 total results. Use the filters to further limit your results.
+2025-09-29 17:53:53: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID,Date , but found:   Status                       Note                                 User ID                                 Date                                  
+2025-09-30 12:12:34: VDB-Badge Photo : [ERROR]: Verify "Document Audit History" Grid title is: Status,Note,UserID,Date , but found:   Status                       Note                                 User ID                                 Date                                  

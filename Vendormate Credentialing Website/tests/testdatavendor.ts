@@ -1,0 +1,55 @@
+export const repuser = {
+    vendorurl : 'https://dashboard-stg.awsdsi.ghx.com/vdb',
+    email : 'arunraj.selvaraj+smokerep@happiestminds.com',
+    password : 'Testuser@21',
+};
+
+export const regUser = {
+    baseurl : 'https://dashboard-stg.awsdsi.ghx.com',
+    emailfirst : 'arunraj.selvaraj+playwrightdemo',
+    emaillast : '@happiestminds.com',
+    password : 'Testuser@18',
+    firstName : 'Arunraj',
+    lastName : 'Selvaraj',
+    middleName : 'S',
+    workPhone : '1234567890',
+    feinId : 22345,
+    companyName : 'Test Company',
+    companyPhone : '1234567890',
+    streetLine1 : '123 Main St',
+    country : 'United States',
+    state : 'Colorado',
+    city : 'Test City',
+    postalCode : '12345',
+    rmUserName : 'vmadmintest@ghx.com',
+    rmPassword : 'CeS#quXE6U*rath!NL+L',
+    loggedInRMName : 'vm admintest',
+    imageFilePath : './tests/data/badge1.jpg',
+    supervisorFirstName : 'Supervisor first name',
+    supervisorLastName : 'Supervisor last name',
+    supervisorEmail : 'supervisor@test.com',
+    supervisorPhone : '1234567890',
+    accessToken : 'https://login-stg.awsdsi.ghx.com/identity-service/token?grant_type=client_credentials&client_id=7E690ED5D3965029C44D086F72AFB1C617D7F1C1&client_secret=DBDF69D49BDBD50315A8C87B1442B32F56E7A056&scope=openid+profile+offline_access&sub=vm_system_user',
+    healthSystemName : 'Newyord Automation',
+    billingAddress1: '123 Billing St',
+    billingAddress2: 'Suite 100',
+    billingCity: 'Los Angeles',
+    billingState: 'California',
+    billingZip: '12345',
+    billingCountry: 'United States',
+    billingEmail: 'test@test.com',
+    cardHolderName: 'Test User',
+    cardType: 'Visa',
+    cardNumber: '4112344112344113',                 
+    expMonth: '12',
+    expYear: '2025',
+    cvcNumber: '123'   
+
+};
+
+export const MongoClient = {
+    url: 'mongodb://localhost:27017',
+    dbName: 'testdb',
+    collectionName: 'testcollection',
+    client: null,
+}

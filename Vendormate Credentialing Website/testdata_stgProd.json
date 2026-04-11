@@ -1,0 +1,26 @@
+{
+    "VAT_Testdata": [
+        {
+            "VerificationStatusDropdownField": "All",
+            "documentName": "Badge Photo",
+            "Rep_Emailaddress": "arunraj.selvaraj+pcsupplierinitialnew1709251341@happiestminds.com",
+            "Grid_Title": "Status,Note,UserID,Date"
+        }
+    ],
+    "VDB_PackagePlan": [
+        {
+            "planTitle": "Gold",
+            "Plan_Feature": [
+                "Service Hours (7am-9pm ET)",
+                "Vendormate Credentialing Provider Network",
+                "Mobile App with Digital Badge",
+                "at participating facilities",
+                "My Credentials",
+                "Single source for credential management",
+                "Share My Credentials",
+                "Download or send your credentials via email",
+                "Up to 2 business days for credential processing"
+            ]
+        }
+    ]
+}

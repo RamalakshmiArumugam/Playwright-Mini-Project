@@ -1,0 +1,17 @@
+{
+
+    "VAT_Testdata": [
+        {
+
+            "RM_URL":"https://login-stg.awsdsi.ghx.com/login",
+            "RM_EmailAddress": "vmadmintest@ghx.com",
+            "RM_Password":"CeS#quXE6U*rath!NL+L",
+            "VerificationStatusDropdownField": "All",
+            "documentName":"Badge Photo",
+            "Rep_Emailaddress": "arunraj.selvaraj+pcsupplierinitialnew1709251341@happiestminds.com",
+            "Grid_Title":"Status,Note,UserID,Date"
+        }
+
+    ]
+}
+ 
